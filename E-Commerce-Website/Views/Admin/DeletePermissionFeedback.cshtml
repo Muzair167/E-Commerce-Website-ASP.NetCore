@@ -1,0 +1,25 @@
+﻿@model E_Commerce_Website.Models.Feedback
+
+@{
+    ViewData["Title"] = "Delete Feedback";
+}
+
+<h2 class="text-danger">Delete Feedback</h2>
+
+@if (Model != null)
+{
+    <p>Are you sure you want to delete the feedback from <strong>@Model.User_Name</strong>?</p>
+
+    <form asp-action="DeleteFeedBack" asp-route-id="@Model.Id" method="post">
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn btn-danger">Yes, Delete</button>
+        <a asp-action="FecthFeedback" class="btn btn-secondary">Cancel</a>
+    </form>
+}
+else
+{
+    <div class="alert alert-warning">
+        <p>Feedback not found.</p>
+        <a asp-action="FecthFeedback" class="btn btn-primary">Back to List</a>
+    </div>
+}

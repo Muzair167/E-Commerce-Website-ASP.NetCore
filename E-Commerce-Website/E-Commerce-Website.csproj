@@ -1,0 +1,232 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>E_Commerce_Website</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Views\Customer\Carts.razor.css" />
+    <Content Include="wwwroot\Admin_image\node_modules\%40esbuild\linux-x64\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\%40rollup\rollup-linux-x64-gnu\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\%40rollup\rollup-linux-x64-musl\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\%40types\estree\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\.package-lock.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\.vite\deps\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\.vite\deps\_metadata.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\esbuild\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\nanoid\async\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\nanoid\non-secure\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\nanoid\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\nanoid\url-alphabet\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\picocolors\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\postcss\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\rollup\dist\es\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\rollup\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\source-map-js\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\style.css" />
+    <Content Include="wwwroot\Admin_image\node_modules\vite\package.json" />
+    <Content Include="wwwroot\Admin_image\node_modules\vite\types\package.json" />
+    <Content Include="wwwroot\html\.vscode\settings.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Session" Version="2.3.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.9">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.9" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.9">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="9.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\Customer_image\" />
+    <Folder Include="wwwroot\Product_image\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\Admin_image\node_modules\%40esbuild\linux-x64\bin\esbuild" />
+    <None Include="wwwroot\Admin_image\node_modules\%40esbuild\linux-x64\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\%40rollup\rollup-linux-x64-gnu\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\%40rollup\rollup-linux-x64-gnu\rollup.linux-x64-gnu.node" />
+    <None Include="wwwroot\Admin_image\node_modules\%40rollup\rollup-linux-x64-musl\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\%40rollup\rollup-linux-x64-musl\rollup.linux-x64-musl.node" />
+    <None Include="wwwroot\Admin_image\node_modules\%40types\estree\LICENSE" />
+    <None Include="wwwroot\Admin_image\node_modules\%40types\estree\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\.bin\esbuild" />
+    <None Include="wwwroot\Admin_image\node_modules\.bin\nanoid" />
+    <None Include="wwwroot\Admin_image\node_modules\.bin\rollup" />
+    <None Include="wwwroot\Admin_image\node_modules\.bin\vite" />
+    <None Include="wwwroot\Admin_image\node_modules\esbuild\bin\esbuild" />
+    <None Include="wwwroot\Admin_image\node_modules\esbuild\install.js" />
+    <None Include="wwwroot\Admin_image\node_modules\esbuild\lib\main.js" />
+    <None Include="wwwroot\Admin_image\node_modules\esbuild\LICENSE.md" />
+    <None Include="wwwroot\Admin_image\node_modules\esbuild\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\async\index.browser.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\async\index.browser.js" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\async\index.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\async\index.js" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\async\index.native.js" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\bin\nanoid.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\index.browser.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\index.browser.js" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\index.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\index.d.cts" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\index.js" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\LICENSE" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\nanoid.js" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\non-secure\index.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\non-secure\index.js" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\url-alphabet\index.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\nanoid\url-alphabet\index.js" />
+    <None Include="wwwroot\Admin_image\node_modules\picocolors\LICENSE" />
+    <None Include="wwwroot\Admin_image\node_modules\picocolors\picocolors.browser.js" />
+    <None Include="wwwroot\Admin_image\node_modules\picocolors\picocolors.js" />
+    <None Include="wwwroot\Admin_image\node_modules\picocolors\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\at-rule.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\comment.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\container.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\css-syntax-error.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\declaration.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\document.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\fromJSON.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\input.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\lazy-result.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\list.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\map-generator.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\no-work-result.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\node.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\parse.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\parser.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\postcss.d.mts" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\postcss.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\postcss.mjs" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\previous-map.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\processor.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\result.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\root.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\rule.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\stringifier.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\stringify.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\symbols.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\terminal-highlight.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\tokenize.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\warn-once.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\lib\warning.js" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\LICENSE" />
+    <None Include="wwwroot\Admin_image\node_modules\postcss\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\bin\rollup" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\es\getLogFilter.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\es\parseAst.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\es\rollup.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\es\shared\node-entry.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\es\shared\parseAst.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\es\shared\watch.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\getLogFilter.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\loadConfigFile.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\native.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\parseAst.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\rollup.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\shared\fsevents-importer.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\shared\index.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\shared\loadConfigFile.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\shared\parseAst.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\shared\rollup.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\shared\watch-cli.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\dist\shared\watch.js" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\LICENSE.md" />
+    <None Include="wwwroot\Admin_image\node_modules\rollup\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\array-set.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\base64-vlq.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\base64.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\binary-search.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\mapping-list.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\quick-sort.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\source-map-consumer.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\source-map-generator.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\source-node.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\lib\util.js" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\LICENSE" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\README.md" />
+    <None Include="wwwroot\Admin_image\node_modules\source-map-js\source-map.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\bin\openChrome.applescript" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\bin\vite.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\client\client.mjs" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\client\env.mjs" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node-cjs\publicUtils.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\chunks\dep-D-7KCb9p.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\chunks\dep-D_zLpgQd.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\chunks\dep-e9kYborm.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\chunks\dep-IQS-Za7F.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\chunks\dep-YkMKzX4u.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\cli.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\constants.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\index.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\dist\node\runtime.js" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\index.cjs" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\index.d.cts" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\LICENSE.md" />
+    <None Include="wwwroot\Admin_image\node_modules\vite\README.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\%40types\estree\flow.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\%40types\estree\index.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\esbuild\lib\main.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\nanoid\async\index.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\nanoid\index.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\nanoid\non-secure\index.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\picocolors\picocolors.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\picocolors\types.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\at-rule.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\comment.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\container.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\css-syntax-error.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\declaration.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\document.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\fromJSON.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\input.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\lazy-result.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\list.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\no-work-result.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\node.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\parse.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\postcss.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\previous-map.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\processor.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\result.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\root.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\rule.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\stringifier.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\stringify.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\postcss\lib\warning.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\rollup\dist\getLogFilter.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\rollup\dist\loadConfigFile.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\rollup\dist\parseAst.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\rollup\dist\rollup.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\source-map-js\lib\source-map-consumer.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\source-map-js\lib\source-map-generator.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\source-map-js\lib\source-node.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\source-map-js\source-map.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\client.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\dist\node\index.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\dist\node\runtime.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\dist\node\types.d-aGj9QkWt.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\types\customEvent.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\types\hmrPayload.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\types\hot.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\types\import-meta.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\types\importGlob.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\types\importMeta.d.ts" />
+    <TypeScriptCompile Include="wwwroot\Admin_image\node_modules\vite\types\metadata.d.ts" />
+  </ItemGroup>
+
+</Project>

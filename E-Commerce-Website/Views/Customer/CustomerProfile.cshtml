@@ -1,0 +1,32 @@
+﻿
+@{
+    ViewData["Title"] = "CustomerProfile";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="row mt-3">
+<h5 class="text-center mt-3 mb-3">Customer Profile</h5>
+    <form method="post" enctype="multipart/form-data" asp-action="ChangeProfileImage">
+        <input type="hidden" name="customer_id" value="@Model.customer_id" />
+
+        <img src="@Url.Content("~/Customer_image/" + Model.customer_image)"
+             alt="Profile Image"
+             style="height:200px; width:200px; border-radius:10px; object-fit:cover;" />
+
+        <input type="file" name="customer_image" class="form-control mt-2 mb-2" />
+        <input type="submit" class="btn btn-primary" value="Change Image" />
+    </form>
+
+
+<form asp-controller="Customer" asp-action="updateCustomerProfile" method="post">
+    <input type="hidden" name="customer_id" value="@Model.customer_id" />
+    <input type="text" name="customer_name" value="@Model.customer_name" class="form-control mb-3" placeholder="Enter your Name" />
+    <input type="text" name="customer_phone" value="@Model.customer_phone" class="form-control mb-3" placeholder="Enter your Phone" />
+    <input type="email" name="customer_email" value="@Model.customer_email" class="form-control mb-3" placeholder="Enter your Email" />
+    <input type="password" name="customer_password" value="@Model.customer_password" class="form-control mb-3" placeholder="Enter your Password" />
+    <input type="text" name="customer_gender" value="@Model.customer_gender" class="form-control mb-3" placeholder="Enter your Gender" />
+    <input type="text" name="customer_country" value="@Model.customer_country" class="form-control mb-3" placeholder="Enter your Country" />
+    <input type="text" name="customer_city" value="@Model.customer_city" class="form-control mb-3" placeholder="Enter your City" />
+    <input type="text" name="customer_adress" value="@Model.customer_adress" class="form-control mb-3" placeholder="Enter your Address" />
+    <button type="submit" class="btn btn-primary w-100">Update Profile</button>
+</form>
+</div>

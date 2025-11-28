@@ -1,0 +1,40 @@
+﻿@model Product
+<div class="container-fluid px-4">
+    <h2 class="mt-4 text-center text-uppercase" style="letter-spacing:4px">Update Product</h2>
+
+</div>
+<div class="row">
+    <div class="col-md-2"></div>
+    <div class="col-md-8">
+        <form asp-action="UpdateProduct" method="post">
+
+            <input type="hidden" name="Product_Id" value="@Model.Product_Id" />
+
+            <input type="text" placeholder="Enter Product Name" name="Product_Name" class="form-control my-3" value="@Model.Product_Name" />
+            <input type="text" placeholder="Enter Product Price" name="Product_Price" class="form-control my-3 " value="@Model.Product_Price" />
+            <input type="text" placeholder="Enter Product description" name="Product_description" class="form-control my-3" value="@Model.Product_description" />
+
+            @Html.Partial("CategoryDropDown", ViewData["category"])
+            <input type="hidden" name="Product_image" value="@Model.Product_image" />
+            <input type="submit" value="Update Product" class="form-control my-3 btn btn-primary" />
+
+
+        </form>
+        <form asp-action="ChangeProductImage" method="post">
+
+            <input type="hidden" name="Product_Id" value="@Model.Product_Id" />
+
+            <input type="hidden" placeholder="Enter Product Name" name="Product_Name" class="form-control my-3" value="@Model.Product_Name" />
+            <input type="hidden" placeholder="Enter Product Price" name="Product_Price" class="form-control my-3 " value="@Model.Product_Price" />
+            <input type="hidden" placeholder="Enter Product description" name="Product_description" class="form-control my-3" value="@Model.Product_description" />
+            <input type="file" name="Product_image" value="@Model.Product_image" />
+            <img src="~/Product_image/@Model.Product_image" asp-append-version="true" alt="Product Image" style="width:250px; height:250px;" />
+
+            <input type="submit" value="Update Product" class="form-control my-3 btn btn-primary" />
+             
+
+        </form>
+        
+    </div>
+    <div class="col-md-2">
+    </div>

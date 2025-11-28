@@ -1,0 +1,15 @@
+﻿@model Customer
+
+<h2 class="text-danger">Do You Want to Delete Customer?</h2>
+
+<form asp-action="Delete" asp-controller="Admin" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="id" value="@Model.customer_id" />
+
+    <p><strong>Name:</strong> @Model.customer_name</p>
+    <p><strong>Email:</strong> @Model.customer_email</p>
+    <p><strong>City:</strong> @Model.customer_city</p>
+
+    <button type="submit" class="btn btn-danger">Delete Customer</button>
+    <a asp-action="FecthCustomer" asp-controller="Admin" class="btn btn-primary">Back to List</a>
+</form>

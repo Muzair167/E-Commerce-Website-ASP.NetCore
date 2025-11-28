@@ -1,0 +1,8 @@
+﻿@model List<Category>
+<select class="form-select my-3" name="Product_Category_Id" required>
+    <option value="">Select any Category</option>
+    @foreach (var cat in Model)
+    {
+        <option value="@cat.Category_Id" selected="@cat.Category_Id=ViewBag.selectedCategoryId">@cat.Category_Name</option>
+    }
+</select>

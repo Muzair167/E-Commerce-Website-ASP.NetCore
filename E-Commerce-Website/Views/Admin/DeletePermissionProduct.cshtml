@@ -1,0 +1,25 @@
+﻿@model E_Commerce_Website.Models.Product
+
+@{
+    ViewData["Title"] = "Delete Product";
+}
+
+<h2 class="text-danger">Delete Product</h2>
+
+@if (Model != null)
+{
+    <p>Are you sure you want to delete the Product <strong>@Model.Product_Name</strong>?</p>
+
+    <form asp-action="DeleteProduct" asp-route-id="@Model.Product_Id" method="post">
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn btn-danger">Yes, Delete</button>
+        <a asp-action="FetchCategory" class="btn btn-secondary">Cancel</a>
+    </form>
+}
+else
+{
+    <div class="alert alert-warning">
+        <p>Category not found.</p>
+        <a asp-action="FetchProduct" class="btn btn-primary">Back to List</a>
+    </div>
+}
